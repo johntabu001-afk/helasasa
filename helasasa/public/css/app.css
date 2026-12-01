@@ -1,0 +1,111 @@
+:root {
+  --bg: #0f1115;
+  --panel: #1a1d24;
+  --muted: #9ba3b4;
+  --orange: #ff8a24
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  background: var(--bg);
+  color: #e6e8ec;
+  font-family: Inter, system-ui, sans-serif
+}
+
+.navbar {
+  background: #151820;
+  border-bottom: 1px solid #292d37
+}
+
+.navbar-brand span,
+.hero h1 span,
+.reward {
+  color: var(--orange)
+}
+
+a {
+  color: #ffad62;
+  text-decoration: none
+}
+
+.hero {
+  background: radial-gradient(circle at 90% 10%, #4a2a17 0, transparent 36%), #1a1d24;
+  border: 1px solid #303541;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -.05em
+}
+
+.eyebrow {
+  color: var(--orange);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .18em
+}
+
+.panel,
+.auth-card {
+  background: var(--panel);
+  border: 1px solid #303541;
+  border-radius: 16px;
+  padding: 24px
+}
+
+.auth-card {
+  max-width: 480px;
+  margin: 35px auto
+}
+
+.form-control {
+  background: #10131a;
+  border-color: #383e4b;
+  color: #fff
+}
+
+.form-control:focus {
+  background: #10131a;
+  color: #fff;
+  border-color: var(--orange);
+  box-shadow: 0 0 0 .2rem #ff8a2430
+}
+
+.btn-orange {
+  background: var(--orange);
+  color: #151515;
+  font-weight: 800;
+  border: 0
+}
+
+.btn-orange:hover {
+  background: #ff9d48;
+  color: #111
+}
+
+.video-thumb {
+  height: 150px;
+  background: linear-gradient(135deg, #292e3a, #4b2c1b);
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 2rem;
+  color: var(--orange)
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #e6e8ec
+}
+
+.text-secondary {
+  color: var(--muted) !important
+}

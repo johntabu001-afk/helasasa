@@ -1,0 +1,4 @@
+@extends('layouts.app') @section('title','HELASASA — Watch and Earn') @section('content')
+<section class="hero p-5 rounded-4"><p class="eyebrow">WATCH · LEARN · EARN</p><h1>Turn your viewing time<br>into <span>rewards.</span></h1><p class="lead text-secondary">Watch sponsored videos, complete verification questions and earn rewards in your HELASASA wallet.</p><a class="btn btn-orange btn-lg mt-3" href="{{ route('register') }}">Create your account</a></section>
+<div class="row g-3 mt-4"><div class="col-md-4"><div class="panel"><h4>Watch videos</h4><p>Complete three verified viewing rounds.</p></div></div><div class="col-md-4"><div class="panel"><h4>Answer questions</h4><p>Demonstrate that you engaged with the content.</p></div></div><div class="col-md-4"><div class="panel"><h4>Earn rewards</h4><p>Successful rewards are added to your wallet.</p></div></div></div>
+@endsection

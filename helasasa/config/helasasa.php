@@ -1,0 +1,2 @@
+<?php
+return ['currency'=>env('HELASSA_CURRENCY','KES'),'default_reward'=>(int)env('HELASSA_DEFAULT_REWARD',10),'rounds'=>(int)env('HELASSA_ROUNDS',3),'gap_seconds'=>(int)env('HELASSA_GAP_SECONDS',180),'question_attempts'=>(int)env('HELASSA_QUESTION_ATTEMPTS',3),'ip_account_limit'=>(int)env('HELASSA_IP_ACCOUNT_LIMIT',1),'ip_strict'=>(bool)env('HELASSA_IP_STRICT',false),'geo_required'=>(bool)env('HELASSA_GEO_REQUIRED',false),'vpn_check_enabled'=>(bool)env('HELASSA_VPN_CHECK_ENABLED',false)];

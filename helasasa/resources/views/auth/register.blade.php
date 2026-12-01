@@ -1,0 +1,3 @@
+@extends('layouts.app') @section('title','Register') @section('content')<div class="auth-card"><h2>Create viewer account</h2><form method="POST" action="{{ route('register') }}">@csrf
+@foreach(['name'=>'Full name','email'=>'Email address','phone'=>'Phone number (254...)'] as $n=>$label)<label class="form-label mt-3">{{ $label }}</label><input class="form-control" name="{{ $n }}" value="{{ old($n) }}" required>@endforeach
+<label class="form-label mt-3">Password</label><input class="form-control" type="password" name="password" required><label class="form-label mt-3">Confirm password</label><input class="form-control" type="password" name="password_confirmation" required><button class="btn btn-orange w-100 mt-4">Register</button></form></div>@endsection
